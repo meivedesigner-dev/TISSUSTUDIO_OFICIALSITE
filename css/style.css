@@ -918,3 +918,12 @@ p + p { margin-top: 14px; }
   .hero__video[data-desktop-src], .hero__video[data-desktop-src] ~ .hero__toggle { display: none; }
   .hero__anim { display: block; width: 100%; background: var(--tissu-brown) center / cover no-repeat; }
 }
+
+/* Menu com mais itens em telas médias: compacta para não espremer logo e botão */
+@media (min-width: 901px) and (max-width: 1260px) {
+  .site-header__inner { gap: 16px; }
+  .site-nav ul { gap: clamp(12px, 1.7vw, 22px); }
+  .site-nav a:not(.btn) { font-size: .68rem; letter-spacing: .07em; white-space: nowrap; }
+  .site-header__logo img { height: 36px; max-width: none; }
+  .site-header__cta { padding: 0 14px; font-size: .64rem; letter-spacing: .08em; white-space: nowrap; }
+}
